@@ -1,0 +1,38 @@
+body { 
+    font-family: monospace;
+    margin: 50px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #e5e7eb;
+    padding: 8px;
+}
+
+th {
+    background: #f8fafc;
+    text-align: center;
+    font-weight: bold;
+}
+
+.num {
+    text-align: center;
+}
+
+td.logo {
+    text-align: center;
+}
+
+img.logo {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+tr:nth-child(even) {
+    background: #fcfdff;
+}
